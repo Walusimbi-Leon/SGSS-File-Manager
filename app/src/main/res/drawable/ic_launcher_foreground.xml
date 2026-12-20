@@ -1,0 +1,18 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="512"
+    android:viewportHeight="512">
+    <!-- Back folder tab -->
+    <path
+        android:fillColor="#DCEFE0"
+        android:pathData="M168,176 C168,166 176,158 186,158 H228 L244,178 H326 C336,178 344,186 344,196 V316 H168 Z" />
+    <!-- Document sheet peeking out -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M206,164 H290 L318,192 V244 H206 Z" />
+    <!-- Front open folder flap -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M168,316 L186,232 C188,223 196,216 206,216 H334 C345,216 353,226 350,237 L330,316 C328,324 320,330 312,330 H182 C173,330 166,323 168,316 Z" />
+</vector>
